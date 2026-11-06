@@ -1,0 +1,29 @@
+# Saumil Singhal — React Portfolio
+
+A responsive portfolio built with React and Vite. Content is based on the supplied final resume, including CGPA 8.74, Prodigal AI experience, three projects, and two certifications.
+
+## Development
+
+Requires Node.js 22.13+.
+
+```sh
+npm install
+npm run dev
+```
+
+## Production
+
+```sh
+npm run build
+npm run preview
+```
+
+Deploy the generated `dist` directory on any static hosting service. Vercel: choose Vite, build command `npm run build`, output `dist`. Netlify uses the same settings. For deployment under a GitHub Pages subdirectory, configure Vite's `base` option to match the repository path.
+
+## Editing
+
+- `src/main.jsx`: components, project content, skills, education, social links.
+- `src/style.css`: responsive design, colors, typography, reduced-motion support.
+- `public/Saumil-Singhal-Resume.pdf`: downloadable supplied resume.
+
+Project illustrations are custom CSS concept graphics, not screenshots of the actual applications. Expandable project notes describe the work without claiming live demos. Fonts use Google Fonts with local system fallbacks.
