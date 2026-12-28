@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Saumil Singhal — resume. B.Tech CSE (AI & ML), VIT Bhopal. CommunityLearn, CafeFlow AI, TruthLens." />
+<title>Saumil Singhal — Resume</title>
+<style>
+  :root{--navy:#1a365d;--ink:#222;--grey:#555;--paper:#fff;--bg:#f1eee6}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Helvetica,Arial,sans-serif;font-size:14px;line-height:1.45}
+  .bar{max-width:820px;margin:18px auto 0;padding:0 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+  .bar a{color:var(--ink);font-size:13px;font-weight:600;text-decoration:none;border-bottom:1px solid var(--ink)}
+  .bar button{font:inherit;font-size:13px;font-weight:600;background:var(--navy);color:#fff;border:0;border-radius:3px;padding:10px 16px;cursor:pointer}
+  main{max-width:820px;margin:14px auto 40px;background:var(--paper);padding:38px 46px 34px;box-shadow:0 12px 40px -18px rgba(30,30,20,.35)}
+  h1{color:var(--navy);font-size:30px;margin:0;text-align:center;letter-spacing:-.5px}
+  .contact{text-align:center;color:var(--grey);font-size:12.5px;margin:6px 0 4px}
+  .contact a{color:var(--grey)}
+  h2{color:var(--navy);font-size:15px;letter-spacing:.4px;margin:18px 0 6px;padding-bottom:3px;border-bottom:1px solid var(--navy)}
+  p{margin:4px 0}
+  ul{margin:4px 0 8px;padding-left:18px}
+  li{margin:2px 0}
+  .role{display:flex;justify-content:space-between;gap:16px;margin-top:10px}
+  .role b{font-size:15px}
+  .role span{white-space:nowrap}
+  .tech{font-style:italic;color:var(--grey);font-size:13px;margin:1px 0 3px}
+  .tech a{color:var(--grey)}
+  @media(max-width:640px){main{padding:26px 20px;margin:10px 10px 30px}.role{flex-direction:column;gap:0}h1{font-size:25px}}
+  @media print{
+    body{background:#fff;font-size:10.5pt}
+    .bar{display:none}
+    main{box-shadow:none;margin:0;max-width:none;padding:10mm 12mm}
+    @page{size:A4;margin:8mm}
+  }
+</style>
+</head>
+<body>
+<div class="bar">
+  <a href="/">← Back to portfolio</a>
+  <button onclick="window.print()">Print / Save as PDF</button>
+</div>
+<main>
+  <h1>Saumil Singhal</h1>
+  <p class="contact">+91 63955 54372 | <a href="mailto:saumilsinghal6395@gmail.com">saumilsinghal6395@gmail.com</a> |
+    <a href="https://linkedin.com/in/saumil-singhal-544ab0278">LinkedIn</a> |
+    <a href="https://github.com/SaumilSinghal20">GitHub</a> |
+    <a href="https://portfolio-saumil.vercel.app">Portfolio</a></p>
+
+  <h2>SUMMARY</h2>
+  <p>B.Tech Computer Science (AI &amp; ML) student at VIT Bhopal (2023–2027, CGPA 8.77) and AI Product Research &amp; Development Intern at Prodigal AI. Built and deployed 3 AI projects: CommunityLearn, a live AI learning platform with payments (React, Node.js, Flask microservice), CafeFlow AI, a cafe operations system (Flask, QR ordering, kitchen display, reservations), and TruthLens deepfake detection.</p>
+
+  <h2>TECHNICAL SKILLS</h2>
+  <p><b>Languages &amp; Frontend:</b> Python, C++, JavaScript, React.js, Tailwind CSS</p>
+  <p><b>Backend:</b> Flask, Node.js/Express, REST APIs, Microservices, MongoDB, PostgreSQL</p>
+  <p><b>GenAI / AI-ML:</b> LangChain, RAG, Model Context Protocol (MCP), Sentence Transformers, FAISS, ChromaDB, PyTorch, Scikit-learn, Hugging Face</p>
+  <p><b>Tools &amp; Core CS:</b> Git, GitHub Actions, AWS, SQL, Data Structures &amp; Algorithms, OOP, DBMS</p>
+
+  <h2>EXPERIENCE</h2>
+  <div class="role"><b>AI Product Research &amp; Development Intern – Prodigal AI</b><span>Jul 2026 – Sep 2026</span></div>
+  <p class="tech">AI Product Research, Prompt Design, Claude</p>
+  <ul>
+    <li>Analyzed many companies' websites and designed a reusable prompt using Claude that generates a detailed report on the same parameters every time, so findings stay consistent and comparable and a company can use them to improve its website.</li>
+    <li>Earned a Gold-tier Certificate of Completion for the 3-month internship.</li>
+  </ul>
+
+  <h2>PROJECTS</h2>
+  <div class="role"><b>CommunityLearn – AI-Powered Learning Platform</b><span>Jan 2025 – Present</span></div>
+  <p class="tech">React.js/Vite, Node.js/Express, Flask, MongoDB/GridFS, Groq Whisper &amp; LLM, Gemini, Razorpay |
+    <a href="https://new-comm-seven.vercel.app">Live Demo</a> | <a href="https://github.com/SaumilSinghal20/new-comm">GitHub</a></p>
+  <ul>
+    <li>Built and deployed a full-stack learning platform: React/Vite on Vercel, a Node.js/Express gatekeeper on Render (student/teacher/admin roles, email-OTP auth, courses, discussions and feedback, MongoDB/GridFS for data and lecture videos), and a separate Flask AI microservice called only by Node, so the browser never talks to the AI service directly.</li>
+    <li>AI teaching pipeline: Groq Whisper transcription of uploaded lectures into teacher-reviewed notes and MCQs, assignment generation from lecture content, and AI auto-grading against solutions/rubrics with teacher override and grade release; students get lecture-grounded chat plus Gemini vision for handwritten/diagram photos.</li>
+    <li>Integrated live Razorpay payments end to end: server-side orders, HMAC signature verification, webhook-based enrollment and refund handling, teacher earnings, and an admin payments ledger recording a 2% platform cut per transaction; first real Rs. 50 payment completed and unlocked the course.</li>
+  </ul>
+
+  <div class="role"><b>CafeFlow AI – Cafe Operations System</b><span>Dec 2026</span></div>
+  <p class="tech">Flask, SQLite, Razorpay (test mode), REST APIs |
+    <a href="https://cafeflow-ai.onrender.com">Live Demo</a> | <a href="https://github.com/SaumilSinghal20/cafeflow-ai">GitHub</a></p>
+  <ul>
+    <li>Built a modular-monolith Flask system for cafes: website, QR table ordering to a kitchen display (KDS), counter and owner admin on one service, with phone-verified anti-prank reservations, 10-minute seat holds and refundable booking tokens.</li>
+    <li>Owner-controlled coupons (codes created only by the owner, validated server-side for eligible items, minimum order and discount caps), staff roles (owner/manager/kitchen/cashier) with login lockout and audit alerts.</li>
+    <li>Integrated Razorpay in test mode (token payment captured and refunded); 213 automated tests. Fictional demo cafe with synthetic data — no real client or revenue yet.</li>
+  </ul>
+
+  <div class="role"><b>TruthLens – Deepfake Detection Web App</b><span>Jul 2024 – Sep 2024</span></div>
+  <p class="tech">React.js, PyTorch, Hugging Face, Transformers.js/ONNX, Tailwind CSS |
+    <a href="https://deepfake-detection-plum.vercel.app">Live Demo</a></p>
+  <ul>
+    <li>Deployed a live web demo running a pretrained 3-class (Real / Deepfake / AI-generated) model in-browser via Transformers.js/ONNX.</li>
+    <li>Shows an Uncertain result below 60% confidence instead of a forced label; preprocessing supports batch checking of 2+ images per request.</li>
+  </ul>
+
+  <h2>EDUCATION</h2>
+  <p><b>Vellore Institute of Technology (VIT), Bhopal, India</b> — B.Tech, Computer Science &amp; Engineering (AI &amp; ML), 2023–2027</p>
+  <p>CGPA: 8.77 | Class 12 (ISC): 81% | Class 10 (ICSE): 87%</p>
+
+  <h2>CERTIFICATIONS</h2>
+  <ul>
+    <li>Career Essentials in Generative AI — Microsoft &amp; LinkedIn</li>
+    <li>Applied Machine Learning in Python — Coursera</li>
+  </ul>
+</main>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # Saumil Singhal — React Portfolio
 
-A responsive portfolio built with React and Vite. Content is based on the supplied final resume, including CGPA 8.74, Prodigal AI experience, three projects, and two certifications.
+A responsive portfolio built with React and Vite. Content matches the current resume (CGPA 8.77, Prodigal AI experience) with four portfolio projects: CommunityLearn, CafeFlow AI, TruthLens and Career Quest (last). The resume page (public/resume.html) matches the updated one-page resume: CommunityLearn, CafeFlow AI, TruthLens.
 
 ## Development
 
@@ -24,6 +24,6 @@ Deploy the generated `dist` directory on any static hosting service. Vercel: cho
 
 - `src/main.jsx`: components, project content, skills, education, social links.
 - `src/style.css`: responsive design, colors, typography, reduced-motion support.
-- `public/Saumil-Singhal-Resume.pdf`: downloadable supplied resume.
+- `public/resume.html`: printable resume page (Print / Save as PDF). The older PDF in public/ is superseded and no longer linked.
 
-Project illustrations are custom CSS concept graphics, not screenshots of the actual applications. Expandable project notes describe the work without claiming live demos. Fonts use Google Fonts with local system fallbacks.
+Project illustrations are custom CSS concept graphics, not screenshots of the actual applications. Expandable project notes link the live demos and state honest status (CafeFlow is a fictional demo cafe, Razorpay test mode). Fonts use Google Fonts with local system fallbacks.
